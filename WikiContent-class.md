@@ -4,7 +4,7 @@ You can use this class to get content from a wikipedia page through pageId<br>
 
 ### Calling the class
 
-For Wikipedia page content (with pageId):
+For Wikipedia page content (with pageId):<br>
 `$wiki = new \Wiki\WikiContent("2158677");`
 
 ### Calling getWikiContent()
