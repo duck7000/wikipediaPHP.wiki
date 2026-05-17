@@ -12,7 +12,6 @@ For Wikipedia page content (with pageId):
 
 ### Results
 
-> array()
 >    [title]               string 
 >    [pageId]              int
 >    [summary]             Array()
