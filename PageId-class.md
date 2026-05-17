@@ -1,7 +1,6 @@
 ### Description of the working
 You can use this class to convert wikidata Id (QID) to wikipedia pageId<br>
-or wikipedia url to pageId
-@note: default siteLanguage: en (parameter $siteLanguage is only needed for other languages)<br>
+or wikipedia url to pageId<br>
 
 ### Calling the class
 
@@ -15,10 +14,10 @@ For Wikipedia search:<br>
 ### Results
 
 @return int|false<br>
->        int pageId or false (if not found)<br><br>
+>        int pageId or false (if not found)
 
 
-
+<br><br>
 ### Calling urlToPageId()
 @param string $url FQDN e.g. https://en.wikipedia.org/wiki/Peter_Fonda<br>
 `$results = $wiki->urlToPageId($url);`
