@@ -14,7 +14,7 @@ For Wikipedia page content (with pageId):
 
 @return array<br>
      array()
->    [title]               string<br>
+>        [title]               string<br>
 >    [pageId]              int<br>
 >    [summary]             Array()<br>
 >    [infobox]             Array()<br>
