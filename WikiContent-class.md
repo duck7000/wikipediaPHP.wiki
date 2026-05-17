@@ -1,10 +1,32 @@
-List of all methods, with descriptions and what data they return
+### Description of the working
+You can use this class to get content from a wikipedia page through pageId<br>
+@note: default siteLanguage: en (parameter $siteLanguage is only needed for other languages)<br>
 
-### titleYearMovietype()
-* This method gets title, originalTitle, year, endYear and movietype.
-* warning: this method replaces title(), originalTitle(), year(), endYear() and movietype().
-* Returns array(title:string|null, originalTitle:string|null, year:int|null, endYear:int|null, movietype:string|null)
+### Calling the class
 
-### runtime()
-* This method gets all runtimes as displayed on title/technical page.
-* Returns array of array (time: int, country: string|null, annotations: array())
+For Wikipedia page content (with pageId):
+`$wiki = new \Wiki\WikiContent("2158677");`
+
+### Calling getWikiContent()
+`$results = $wiki->getWikiContent();`
+
+### Results
+
+@return array()<br>
+>    [title] =>               string 
+>    [pageId] =>              int
+>    [summary] =>             Array()
+>    [infobox] =>             Array()
+>            [Released] =>    Array()
+>            [Recorded] =>    Array()
+>            [Studio] =>      Array()
+>            [Genre] =>       Array()
+>            [Length] =>      Array()
+>            [Label] =>       Array()
+>            [Producer] =>    Array()
+>    [Background] =>          Array()
+>    [Recording] =>           Array()
+>    [Release] =>             Array()
+>    [Artwork] =>             Array()
+>    [Reception] =>           Array()
+>    [Personnel] =>           Array()
