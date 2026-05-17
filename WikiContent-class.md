@@ -13,20 +13,20 @@ For Wikipedia page content (with pageId):
 ### Results
 
 @return array()<br>
->    [title] =>               string 
->    [pageId] =>              int
->    [summary] =>             Array()
->    [infobox] =>             Array()
->            [Released] =>    Array()
->            [Recorded] =>    Array()
->            [Studio] =>      Array()
->            [Genre] =>       Array()
->            [Length] =>      Array()
->            [Label] =>       Array()
->            [Producer] =>    Array()
->    [Background] =>          Array()
->    [Recording] =>           Array()
->    [Release] =>             Array()
->    [Artwork] =>             Array()
->    [Reception] =>           Array()
->    [Personnel] =>           Array()
+>    [title]               string 
+>    [pageId]              int
+>    [summary]             Array()
+>    [infobox]             Array()
+>            [Released]    Array()
+>            [Recorded]    Array()
+>            [Studio]      Array()
+>            [Genre]       Array()
+>            [Length]      Array()
+>            [Label]       Array()
+>            [Producer]    Array()
+>    [Background]          Array()
+>    [Recording]           Array()
+>    [Release]             Array()
+>    [Artwork]             Array()
+>    [Reception]           Array()
+>    [Personnel]           Array()
