@@ -12,7 +12,6 @@ For Wikipedia page content (with pageId):
 
 ### Results
 
-@return array()<br>
 > array()
 >    [title]               string 
 >    [pageId]              int
