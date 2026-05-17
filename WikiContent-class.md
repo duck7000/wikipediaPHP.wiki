@@ -13,6 +13,7 @@ For Wikipedia page content (with pageId):
 ### Results
 
 @return array()<br>
+
 >    [title]               string 
 >    [pageId]              int
 >    [summary]             Array()
