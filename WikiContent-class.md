@@ -14,20 +14,20 @@ For Wikipedia page content (with pageId):
 
 @return array<br>
      array()
->        [title]               string<br>
->    [pageId]              int<br>
->    [summary]             Array()<br>
->    [infobox]             Array()<br>
->            [Released]    Array()<br>
->            [Recorded]    Array()<br>
->            [Studio]      Array()<br>
->            [Genre]       Array()<br>
->            [Length]      Array()<br>
->            [Label]       Array()<br>
->            [Producer]    Array()<br>
->    [Background]          Array()<br>
->    [Recording]           Array()<br>
->    [Release]             Array()<br>
->    [Artwork]             Array()<br>
->    [Reception]           Array()<br>
->    [Personnel]           Array()<br>
+>        [title]               string
+>        [pageId]              int
+>        [summary]             Array()
+>        [infobox]             Array()
+>            [Released]    Array()
+>            [Recorded]    Array()
+>            [Studio]      Array()
+>            [Genre]       Array()
+>            [Length]      Array()
+>            [Label]       Array()
+>            [Producer]    Array()
+>        [Background]          Array()
+>        [Recording]           Array()
+>        [Release]             Array()
+>        [Artwork]             Array()
+>        [Reception]           Array()
+>        [Personnel]           Array()
