@@ -22,6 +22,7 @@ For Wikipedia search:<br>
 <br><br>
 ### Calling urlToPageId()
 @param string $url FQDN e.g. https://en.wikipedia.org/wiki/Peter_Fonda<br>
+@note: any site language is supported e.g. https://nl.wikipedia.org
 `$results = $wiki->urlToPageId($url);`
 
 ### Results
