@@ -29,7 +29,7 @@ $wiki = new \Wiki\WikiContent("2158677");
 $results = $wiki->getWikiContent($siteLanguage = "en");
 ```
 
-Convert wikimedia Qid to pageId:<br>
+Convert wikidata Qid to pageId:<br>
 @parameter string $qid wikidata id
 ```php
 $wiki = new \Wiki\PageId();
