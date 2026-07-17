@@ -7,6 +7,13 @@ or wikipedia url to pageId<br>
 For Wikipedia search:<br>
 `$wiki = new \Wiki\PageId();`
 
+<br><br>
+### Calling wikiDataUrlToQid($wikiDataUrl) (parse url to get Qid)
+@param string $wikiDataUrl FQDN e.g. https://www.wikidata.org/wiki/Q1970150<br>
+`$results = $wiki->qidToPageId($wikiDataUrl);`
+
+@return string|false<br>
+>        string Qid or false
 
 <br><br>
 ### Calling qidToPageId()
