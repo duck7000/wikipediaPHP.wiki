@@ -11,7 +11,8 @@ but can also be used for artist/persons or bands<br>
 >     Bibliography
 >     See_also
 >     Release_history
->     Awards
+>     Award
+>     Accolade
 >     Further_reading
 
 
